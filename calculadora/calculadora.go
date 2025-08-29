@@ -40,9 +40,25 @@ func parsear(entrada string) int {
 	return operador
 }
 
-func leerEntrada() string {
+func LeerEntrada() string {
 	scanner := bufio.NewScanner(os.Stdin)
 	scanner.Scan()
 	return scanner.Text()
 
 }
+
+//
+
+// Primero instalar GIT en LAPTOP
+//git --version    //para saber versión
+//
+//go mod init github.com/camorales2608-01/mycalculator
+//git remote add origin https://github.com/camorales2608-01/mycalculator.git
+//git add .
+//git commit -m 'Commit Inicial'   //no funciona, primero hacer la siguiente instrucción
+//git config --global user.email "camorales2608@gmail.com"
+////git commit -m 'Commit Inicial'
+//git push origin master    //no funciona averigual con git branch
+//git branch      para saber que colocar por master. Indica "main"
+//git push origin main
+// git tag v1.0.0
